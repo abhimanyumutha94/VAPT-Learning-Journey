@@ -1,0 +1,16 @@
+# Secrets and sensitive local files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+tokens.*
+
+# Local exports and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
